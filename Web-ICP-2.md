@@ -12,6 +12,8 @@ I created an html file about french fries. It had to contain the following:
 ![](https://github.com/md56n/WebandMobileProgramming-2020/blob/master/Web/WebICP2/HTML/Documentation/Part1.png)
 ![](https://github.com/md56n/WebandMobileProgramming-2020/blob/master/Web/WebICP2/HTML/Documentation/Part2.png)
 
+
+
 # CSS:
 Using source code that mimics the Google homepage, I added images for the notifications, profile picture, and recently viewed pages.
 
