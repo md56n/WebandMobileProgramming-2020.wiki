@@ -17,3 +17,6 @@ Using source code that mimics the Google homepage, I added images for the notifi
 
 ![Google Page](https://github.com/md56n/WebandMobileProgramming-2020/blob/master/Web/WebICP2/CSS/Documentation/Webpage.png)
 
+I also created a file that displays nine colored boxes in a square in the center of the page.
+
+![](https://github.com/md56n/WebandMobileProgramming-2020/blob/master/Web/WebICP2/CSS/Documentation/Squares.png)
