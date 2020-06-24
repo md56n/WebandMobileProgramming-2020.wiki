@@ -1,3 +1,3 @@
 Today I tried to make an application to keep track of a to do list. There was a form to input new tasks and a way to check them off. There was also a countdown clock where you could input the time to countdown until. I had trouble getting the output to display.
-![](https://github.com/md56n/WebandMobileProgramming-2020/blob/master/Web/WebICP5/Documentation/Screenshot%20(79).png)!
-[](https://github.com/md56n/WebandMobileProgramming-2020/blob/master/Web/WebICP5/Documentation/Screenshot%20(80).png)
+![](https://github.com/md56n/WebandMobileProgramming-2020/blob/master/Web/WebICP5/Documentation/Screenshot%20(79).png)
+![](https://github.com/md56n/WebandMobileProgramming-2020/blob/master/Web/WebICP5/Documentation/Screenshot%20(80).png)
