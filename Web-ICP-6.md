@@ -1,0 +1,3 @@
+Today I tried to make an application to search for restaurants and recipes. There was a form to input what food the user was searching for and two functions to search online APIs for results. I had trouble getting the output to display. I closed and reopened the file, and was unable to run it.
+![](https://github.com/md56n/WebandMobileProgramming-2020/blob/master/Web/WebICP6/Documentation/Screenshot%20(87).png)
+![](https://github.com/md56n/WebandMobileProgramming-2020/blob/master/Web/WebICP6/Documentation/Screenshot%20(88).png)
