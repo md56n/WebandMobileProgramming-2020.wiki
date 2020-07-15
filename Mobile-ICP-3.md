@@ -1,1 +1,3 @@
-new
+I created an app to view the ten most recent earthquakes. I retrieved the JSON information from an API and parsed it to display properly. The app sorts the earthquakes by time and when you select one the app opens the url for more information.
+![](https://github.com/md56n/WebandMobileProgramming-2020/blob/master/Mobile/ICP3/Documentation/eqs.png)
+![](https://github.com/md56n/WebandMobileProgramming-2020/blob/master/Mobile/ICP3/Documentation/details.png)
